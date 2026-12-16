@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Формы — НИУ ВШЭ СПб</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header>
+    <a href="index.html"><img src="images/icon.png" width="32" height="32" alt="На главную"></a>
+    <h1>НИУ ВШЭ — Санкт-Петербург</h1>
+  </header>
+  <nav>
+    <a href="index.html"><img src="images/icon.png" width="24" height="24" alt="На главную"></a>
+    <a href="index.html">Главная</a>
+    <a href="buildings.html">Корпуса</a>
+    <a href="life.html">Учёба</a>
+    <a href="campus.html">Фото и таблица</a>
+    <a class="active" href="forms.html">Формы</a>
+    <a href="passport.html">DOM чтение</a>
+    <a href="latin.html">Латиница</a>
+    <a href="task.html">Задача 1013</a>
+    <a href="campus.html#album">Закладка: альбом</a>
+    <a href="https://spb.hse.ru/" target="_blank">spb.hse.ru</a>
+    <a href="https://www.hse.ru/" target="_blank"><img src="images/thumb.png" width="24" height="24" alt="ВШЭ"> hse.ru</a>
+  </nav>
+    <nav>
+      <a href="#s1">Раздел 1</a>
+      <a href="#s2">Раздел 2</a>
+      <a href="#top">к началу</a>
+    </nav>
+    <h2>Формы на удалённый сервер</h2>
+    <p>Обе формы отправляют POST на https://httpbin.org/post (откроется в новой вкладке). Поля уже заполнены.</p>
+    <h3 id="s1">Раздел 1. Контактные данные</h3>
+    <form action="https://httpbin.org/post" method="post" target="_blank">
+      <label>Фамилия <input type="text" name="surname" value="Швечков"></label>
+      <label>Имя <input type="text" name="firstname" value="Антон"></label>
+      <label>Группа <input type="text" name="group" value="БАНЭК255С"></label>
+      <label>Мобильный телефон <input type="text" name="mobile" value="+7 900 000 00 00"></label>
+      <label>Электронная почта <input type="text" name="email" value="anseshvechkov@edu.hse.ru"></label>
+      <label>Дата отправки <input type="date" name="send_date" value="2026-10-21"></label>
+      <input type="hidden" name="discipline_group" value="1">
+      <p><button type="submit">Отправить контакты</button></p>
+    </form>
+    <p><a href="#top">к началу</a></p>
+    <h3 id="s2">Раздел 2. Запись на экскурсию по кампусу</h3>
+    <form action="https://httpbin.org/post" method="post" target="_blank">
+      <label>Имя на бейдже (text) <input type="text" name="badge_name" value="Антон"></label>
+      <label>Курс (number) <input type="number" name="course" value="1" min="1" max="4"></label>
+      <p>Корпус старта (radio)</p>
+      <label><input type="radio" name="start_building" value="kantemirovskaya" checked> Кантемировская</label>
+      <label><input type="radio" name="start_building" value="griboyedov"> Грибоедова</label>
+      <label><input type="radio" name="start_building" value="pechatnikov"> Союза Печатников</label>
+      <p>Что показать (checkbox)</p>
+      <label><input type="checkbox" name="show_atrium" value="yes" checked> атриум</label>
+      <label><input type="checkbox" name="show_yard" value="yes" checked> двор</label>
+      <label><input type="checkbox" name="show_library" value="yes"> библиотеку</label>
+      <label>Дата экскурсии (date) <input type="date" name="tour_date" value="2026-11-01"></label>
+      <label>Пароль записи (password) <input type="password" name="tour_password" value="hse-spb"></label>
+      <input type="hidden" name="campus" value="hse_spb">
+      <p><button type="submit">Отправить заявку (значения по умолчанию)</button></p>
+    </form>
+    <p><a href="#top">к началу</a></p>
+  <footer>Швечков А. · БАНЭК255С · информационная среда НИУ ВШЭ СПб</footer>
+</body>
+</html>

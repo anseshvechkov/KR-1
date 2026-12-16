@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Изменяем кириллицу на латиницу по клику</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header>
+    <a href="index.html"><img src="images/icon.png" width="32" height="32" alt="На главную"></a>
+    <h1>НИУ ВШЭ — Санкт-Петербург</h1>
+  </header>
+  <nav>
+    <a href="index.html"><img src="images/icon.png" width="24" height="24" alt="На главную"></a>
+    <a href="index.html">Главная</a>
+    <a href="buildings.html">Корпуса</a>
+    <a href="life.html">Учёба</a>
+    <a href="campus.html">Фото и таблица</a>
+    <a href="forms.html">Формы</a>
+    <a href="passport.html">DOM чтение</a>
+    <a class="active" href="latin.html">Латиница</a>
+    <a href="task.html">Задача 1013</a>
+    <a href="campus.html#album">Закладка: альбом</a>
+    <a href="https://spb.hse.ru/" target="_blank">spb.hse.ru</a>
+    <a href="https://www.hse.ru/" target="_blank"><img src="images/thumb.png" width="24" height="24" alt="ВШЭ"> hse.ru</a>
+  </nav>
+    <h2>Изменяем кириллицу на латиницу по клику</h2>
+    <div>Нажмите кнопку или на таблицу паспорта — фамилия, имя и остальные кириллические поля станут латиницей.</div>
+    <table id="latin-click">
+      <tr>
+        <td rowspan="6"><img src="images/passport.jpg" width="120" height="160" alt="Фото"></td>
+        <td>РОССИЙСКАЯ ФЕДЕРАЦИЯ. Страницы 2–3</td>
+      </tr>
+      <tr>
+        <td>
+          Фамилия: <span id="last-name">Швечков</span><br>
+          Имя: <span id="first-name">Антон</span><br>
+          Отчество: <span id="patronymic">Сергеевич</span><br>
+          Год рождения: <span id="birth-year">2007</span><br>
+          Место рождения: <span id="birth-place">г. Электросталь</span><br>
+          Выдан: <span id="issued-by">ГУ МВД по Московской области</span>
+        </td>
+      </tr>
+    </table>
+    <p><button type="button" onclick="toLatin()">Заменить кириллицу на латиницу</button></p>
+    <div id="status">Пока кириллица. Кликните.</div>
+  <footer>Швечков А. · БАНЭК255С · информационная среда НИУ ВШЭ СПб</footer>
+  <script src="js/latin.js"></script>
+</body>
+</html>
